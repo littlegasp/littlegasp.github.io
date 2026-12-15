@@ -1,0 +1,9 @@
+{
+  "name": "little-gasp-instagram",
+  "version": "0.1.0",
+  "description": "Thirteen Instagram skills (reels, captions, carousels, stories, profile, plan, comments, replies, DMs, repurposing, audits, viral research, humanizer) tuned for Little Gasp (@littlegasp.co, littlegasp.com): every skill reads the Little Gasp brief and checks its rules before showing a draft. Based on Jake Schincariol's MIT-licensed instagram-agent-skill.",
+  "author": { "name": "Little Gasp" },
+  "homepage": "https://littlegasp.com",
+  "license": "MIT",
+  "keywords": ["instagram", "reels", "captions", "little-gasp"]
+}

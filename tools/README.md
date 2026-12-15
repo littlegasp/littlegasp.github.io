@@ -4,6 +4,8 @@ Everything here was written by Claude while building Little Gasp. None of it is 
 Most scripts were first run from `/tmp/claude-0/...`; paths inside them may still point there,
 so change the paths (or copy the folder back to that place) before running.
 
+Fresh sandbox: run `sh tools/reels/support/setup.sh` first (fonts + `vtime.js`, `fontroute.py`, `flow-auto.py`, `host.html` into `/tmp/claude-0`, recreated 15 Dec 2026).
+
 Common setup: serve the repo on port 8765 (`python3 -m http.server 8765` from the repo root),
 Python 3 with `playwright` (Chromium), `Pillow`, and `ffmpeg` for the reels.
 
@@ -31,3 +33,6 @@ Python 3 with `playwright` (Chromium), `Pillow`, and `ffmpeg` for the reels.
 - Each folder is one reel: `t.html` (or `chat.html`, `ride.html`, `l.html`) is an HTML timeline with a `render(t)` function; `render.py`/`mk.py` screenshots it frame by frame and joins the frames with ffmpeg; `hook.py` makes the opening hook.
   `anr` Memory Lane ride, `llr` Sealed with Love split, `myr`/`mc` Miss You chat, `op` Diwali opinion, `ed` editor time-lapse, `bd` Bhai Dooj countdown, `prr` Ring Hunt, `lnv` Late Night Vinyl "tracklist" (record with `rec-vinyl-story.py`, then `lnv/overlays.py` + `lnv/compose.py`; chapters named like a record's tracklist), `ml`, `sw` earlier tests.
 - Owner's rule: every reel needs a different storyboard, format and hook; no prices (except the ₹200 carousel); never say "AI-made".
+
+## instagram-skills/
+- The 13 `/ig-*` Instagram skills (MIT) with the Little Gasp brief in `references/little-gasp.md`. Add the folder as a plugin/skills in Claude to use them.
